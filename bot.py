@@ -783,3 +783,38 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+
+@dp.message(F.text)
+async def handle_manual_exif_text(message: Message, state: FSMContext):
+    # Accept JSON pasted as plain text when user is in manual mode
+    try:
+        data = await state.get_data()
+        if data.get("exif_mode") != "manual":
+            return  # ignore plain text unless manual mode is active
+
+        text = message.text.strip()
+        if not (text.startswith("{") and text.endswith("}")):
+            return
+
+        exif_data = json.loads(text)
+        if not isinstance(exif_data, dict):
+            await message.answer("❌ JSON должен содержать объект с тегами")
+            return
+
+        await state.update_data(custom_exif=exif_data, profile="custom.json")
+        await message.answer(
+            "✅ Принял EXIF из текста. Можешь отправлять фото и жать «Обработать фото».",
+            reply_markup=settings_keyboard(
+                gps=("GPSLatitude" in exif_data or "GPS" in exif_data),
+                profile="custom.json",
+                strength=(await state.get_data()).get("strength", 2),
+                filename_fmt=(await state.get_data()).get("filename_fmt", "IMG_XXXXX.JPG"),
+                exif_mode="manual"
+            )
+        )
+    except json.JSONDecodeError:
+        # ignore non-JSON/regular chat messages
+        return
+    except Exception as e:
+        await message.answer("❌ Ошибка при разборе JSON: %s" % e)

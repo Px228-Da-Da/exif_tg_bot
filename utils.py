@@ -197,9 +197,9 @@ os.makedirs(TMP_DIR, exist_ok=True)
 #             focal_length = float(exif_data['FocalLength'])
 #             if is_aps_c:
 #                 focal_length_35mm = int(focal_length * 1.5)
-#                 cmd.append(f"-FocalLengthIn35mmFilm={focal_length_35mm}")
+#                 cmd.append(f"-FocalLengthIn35mmFormat={focal_length_35mm}")
 #             else:
-#                 cmd.append("-FocalLengthIn35mmFilm=")
+#                 cmd.append("-FocalLengthIn35mmFormat=")
 
 #         # Допустимые EXIF ключи
 #         compatible_tags = {
@@ -212,15 +212,15 @@ os.makedirs(TMP_DIR, exist_ok=True)
 #             'BrightnessValue', 'ExposureBiasValue', 'MeteringMode', 'Flash',
 #             'ColorSpace', 'SubsecTime', 'SubsecTimeOriginal', 'SubsecTimeDigitized',
 #             'ExifImageWidth', 'ExifImageHeight', 'SensingMethod', 'SceneType',
-#             'ExposureMode', 'WhiteBalance', 'FocalLengthIn35mmFilm',
+#             'ExposureMode', 'WhiteBalance', 'FocalLengthIn35mmFormat',
 #             'SceneCaptureType', 'LensMake', 'LensModel', 'LensSpecification',
 #             'LensSerialNumber', 'BodySerialNumber', 'CameraElevationAngle',
 #             'DateTimeOriginal', 'DateTimeDigitized', 'DateTime',
 #             'FocalPlaneXResolution', 'FocalPlaneYResolution', 'FocalPlaneResolutionUnit'
-#         }
+#         , 'ISO', 'LensInfo', 'CameraModelName'}
 
 #         for key, val in exif_data.items():
-#             if key == "Orientation" or key == "FocalLengthIn35mmFilm":
+#             if key == "Orientation" or key == "FocalLengthIn35mmFormat":
 #                 continue
 #             if key not in compatible_tags:
 #                 continue
@@ -510,13 +510,13 @@ def apply_exif_metadata(image_path, profile_name=None, gps_on=True, fixed_dateti
                 focal_length = float(focal_length_str)
                 if is_aps_c:
                     focal_length_35mm = int(focal_length * 1.5)
-                    cmd.append(f"-FocalLengthIn35mmFilm={focal_length_35mm}")
+                    cmd.append(f"-FocalLengthIn35mmFormat={focal_length_35mm}")
                 else:
-                    cmd.append("-FocalLengthIn35mmFilm=")
+                    cmd.append("-FocalLengthIn35mmFormat=")
                 cmd.append(f"-FocalLength={focal_length}")
             except ValueError as e:
                 print(f"[EXIF] Invalid FocalLength format: {exif_data['FocalLength']}, error: {e}")
-                cmd.append("-FocalLengthIn35mmFilm=")
+                cmd.append("-FocalLengthIn35mmFormat=")
 
         # Допустимые EXIF ключи
         compatible_tags = {
@@ -529,15 +529,15 @@ def apply_exif_metadata(image_path, profile_name=None, gps_on=True, fixed_dateti
             'BrightnessValue', 'ExposureBiasValue', 'MeteringMode', 'Flash',
             'ColorSpace', 'SubsecTime', 'SubsecTimeOriginal', 'SubsecTimeDigitized',
             'ExifImageWidth', 'ExifImageHeight', 'SensingMethod', 'SceneType',
-            'ExposureMode', 'WhiteBalance', 'FocalLengthIn35mmFilm',
+            'ExposureMode', 'WhiteBalance', 'FocalLengthIn35mmFormat',
             'SceneCaptureType', 'LensMake', 'LensModel', 'LensSpecification',
             'LensSerialNumber', 'BodySerialNumber', 'CameraElevationAngle',
             'DateTimeOriginal', 'DateTimeDigitized', 'DateTime',
             'FocalPlaneXResolution', 'FocalPlaneYResolution', 'FocalPlaneResolutionUnit'
-        }
+        , 'ISO', 'LensInfo', 'CameraModelName'}
 
         for key, val in exif_data.items():
-            if key == "Orientation" or key == "FocalLengthIn35mmFilm":
+            if key == "Orientation" or key == "FocalLengthIn35mmFormat":
                 continue
             if key not in compatible_tags:
                 continue
