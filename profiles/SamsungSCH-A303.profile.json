@@ -1,0 +1,22 @@
+{
+  "Make": "MSM6500",
+  "Model": "SCH-A303",
+  "Software": "AB03\b",
+  "ExposureTime": 0.04761904762,
+  "FNumber": 2.777777778,
+  "MeteringMode": 1,
+  "Flash": 0,
+  "WhiteBalance": 0,
+  "SceneCaptureType": 0,
+  "ExposureMode": 0,
+  "CustomRendered": 0,
+  "ColorSpace": 1,
+  "XResolution": 72,
+  "YResolution": 72,
+  "ResolutionUnit": "inches",
+  "YCbCrPositioning": 1,
+  "DateTimeOriginal": "2010:03:19 13:06:18",
+  "ExposureBiasValue": 0.4444444444,
+  "DateTimeDigitized": "2010:03:19 13:06:18",
+  "Orientation": 1
+}

@@ -1,0 +1,199 @@
+{
+  "SourceFile": "GooglePixel4.jpg",
+  "ExifTool:ExifToolVersion": 13.3,
+  "ExifTool:Warning": "[minor] Unrecognized MakerNotes",
+  "System:Directory": "/home/git/Downloads/exif-bot/profiles/Google",
+  "System:FileAccessDate": "2025:08:12 20:48:53+00:00",
+  "System:FileInodeChangeDate": "2025:08:12 20:48:53+00:00",
+  "System:FileModifyDate": "2020:02:19 16:03:14+00:00",
+  "System:FileName": "GooglePixel4.jpg",
+  "System:FilePermissions": 100644,
+  "System:FileSize": 34285,
+  "File:BitsPerSample": 8,
+  "File:ColorComponents": 3,
+  "File:EncodingProcess": 0,
+  "File:ExifByteOrder": "II",
+  "File:FileType": "JPEG",
+  "File:FileTypeExtension": "JPG",
+  "File:ImageHeight": 8,
+  "File:ImageWidth": 8,
+  "File:MIMEType": "image/jpeg",
+  "File:YCbCrSubSampling": "2 2",
+  "IFD0:ImageHeight": 1944,
+  "IFD0:ImageWidth": 2592,
+  "IFD0:Make": "Google",
+  "IFD0:Model": "Pixel 4",
+  "IFD0:ModifyDate": "2020:02:18 15:30:13",
+  "IFD0:Orientation": 1,
+  "IFD0:ResolutionUnit": 2,
+  "IFD0:Software": "HDR+ 1.0.294952950zdh",
+  "IFD0:XResolution": 72,
+  "IFD0:YCbCrPositioning": 1,
+  "IFD0:YResolution": 72,
+  "ExifIFD:ApertureValue": 1.72907446261573,
+  "ExifIFD:BrightnessValue": 9.86,
+  "ExifIFD:ColorSpace": 1,
+  "ExifIFD:ComponentsConfiguration": "1 2 3 0",
+  "ExifIFD:Contrast": 0,
+  "ExifIFD:CreateDate": "2020:02:18 15:30:13",
+  "ExifIFD:CustomRendered": 1,
+  "ExifIFD:DateTimeOriginal": "2020:02:18 15:30:13",
+  "ExifIFD:DigitalZoomRatio": 0,
+  "ExifIFD:ExifImageHeight": 1944,
+  "ExifIFD:ExifImageWidth": 2592,
+  "ExifIFD:ExifVersion": "0231",
+  "ExifIFD:ExposureCompensation": 0,
+  "ExifIFD:ExposureMode": 0,
+  "ExifIFD:ExposureProgram": 2,
+  "ExifIFD:ExposureTime": 0.00017,
+  "ExifIFD:FNumber": 1.73,
+  "ExifIFD:Flash": 24,
+  "ExifIFD:FlashpixVersion": "0100",
+  "ExifIFD:FocalLength": 4.38,
+  "ExifIFD:FocalLengthIn35mmFormat": 27,
+  "ExifIFD:ISO": 59,
+  "ExifIFD:MaxApertureValue": 1.72907446261573,
+  "ExifIFD:MeteringMode": 2,
+  "ExifIFD:OffsetTime": "-08:00",
+  "ExifIFD:OffsetTimeDigitized": "-08:00",
+  "ExifIFD:OffsetTimeOriginal": "-08:00",
+  "ExifIFD:Saturation": 0,
+  "ExifIFD:SceneCaptureType": 0,
+  "ExifIFD:SceneType": 1,
+  "ExifIFD:SensingMethod": 2,
+  "ExifIFD:Sharpness": 0,
+  "ExifIFD:ShutterSpeedValue": "0.00017025679520879",
+  "ExifIFD:SubSecTime": "069442",
+  "ExifIFD:SubSecTimeDigitized": "069442",
+  "ExifIFD:SubSecTimeOriginal": "069442",
+  "ExifIFD:SubjectDistance": 1.669,
+  "ExifIFD:SubjectDistanceRange": 2,
+  "ExifIFD:WhiteBalance": 0,
+  "InteropIFD:InteropIndex": "R98",
+  "InteropIFD:InteropVersion": "0100",
+  "IFD1:Compression": 6,
+  "IFD1:ImageHeight": 121,
+  "IFD1:ImageWidth": 162,
+  "IFD1:Orientation": 1,
+  "IFD1:ResolutionUnit": 2,
+  "IFD1:ThumbnailImage": "(Binary data 3061 bytes, use -b option to extract)",
+  "IFD1:ThumbnailLength": 3061,
+  "IFD1:ThumbnailOffset": 27172,
+  "IFD1:XResolution": 72,
+  "IFD1:YResolution": 72,
+  "XMP-x:XMPToolkit": "Adobe XMP",
+  "XMP-xmpNote:HasExtendedXMP": "3a2765157bf52b02ebbbe76381bd9ec8",
+  "JFIF:JFIFVersion": "1 1",
+  "JFIF:ResolutionUnit": 0,
+  "JFIF:XResolution": 1,
+  "JFIF:YResolution": 1,
+  "ICC-header:CMMFlags": 0,
+  "ICC-header:ColorSpaceData": "RGB ",
+  "ICC-header:ConnectionSpaceIlluminant": "0.9642 1 0.82491",
+  "ICC-header:DeviceAttributes": "0 0",
+  "ICC-header:DeviceManufacturer": "GOOG",
+  "ICC-header:DeviceModel": "",
+  "ICC-header:PrimaryPlatform": "",
+  "ICC-header:ProfileCMMType": "",
+  "ICC-header:ProfileClass": "mntr",
+  "ICC-header:ProfileConnectionSpace": "XYZ ",
+  "ICC-header:ProfileCreator": "GOOG",
+  "ICC-header:ProfileDateTime": "2016:12:08 09:38:28",
+  "ICC-header:ProfileFileSignature": "acsp",
+  "ICC-header:ProfileID": "117 225 166 177 60 52 55 99 16 200 171 102 6 50 162 138",
+  "ICC-header:ProfileVersion": 1024,
+  "ICC-header:RenderingIntent": 0,
+  "ICC_Profile:BlueMatrixColumn": "0.14305 0.06061 0.71391",
+  "ICC_Profile:BlueTRC": "(Binary data 32 bytes, use -b option to extract)",
+  "ICC_Profile:ChromaticAdaptation": "1.04788 0.02292 -0.05019 0.02959 0.99048 -0.01704 -0.00922 0.01508 0.75168",
+  "ICC_Profile:GreenMatrixColumn": "0.38512 0.7169 0.09706",
+  "ICC_Profile:GreenTRC": "(Binary data 32 bytes, use -b option to extract)",
+  "ICC_Profile:MediaBlackPoint": "0 0 0",
+  "ICC_Profile:MediaWhitePoint": "0.95045 1 1.08905",
+  "ICC_Profile:ProfileCopyright": "Copyright (c) 2016 Google Inc.",
+  "ICC_Profile:ProfileDescription": "sRGB IEC61966-2.1",
+  "ICC_Profile:RedMatrixColumn": "0.43604 0.22249 0.01392",
+  "ICC_Profile:RedTRC": "(Binary data 32 bytes, use -b option to extract)",
+  "XMP-Device:Cameras": [
+    {
+      "Camera": {
+        "DepthMap": {
+          "ConfidenceURI": "android/confidencemap",
+          "DepthURI": "android/depthmap",
+          "Far": 0.321765,
+          "Format": "RangeLinear",
+          "ItemSemantic": "Depth",
+          "MeasureType": "OpticalAxis",
+          "Near": -0.125004,
+          "Units": "None"
+        },
+        "Image": {
+          "ItemSemantic": "Primary",
+          "ItemURI": "primary_image"
+        },
+        "ImagingModel": {
+          "Distortion": "AACAPwAAAAD+97c9AAAAANTLgb4AAAAA6rhPPgAAAAA",
+          "DistortionCount": 4,
+          "FocalLengthX": 3167.425537,
+          "FocalLengthY": 3167.425537,
+          "ImageHeight": 1944,
+          "ImageWidth": 2592,
+          "PixelAspectRatio": 1.0,
+          "PrincipalPointX": 2009.334229,
+          "PrincipalPointY": 1543.411865,
+          "Skew": 0.0
+        },
+        "Trait": "Logical"
+      }
+    }
+  ],
+  "XMP-Device:Container": {
+    "Directory": [
+      {
+        "Item": {
+          "DataURI": "primary_image",
+          "Length": 0,
+          "Mime": "image/jpeg"
+        }
+      },
+      {
+        "Item": {
+          "DataURI": "android/depthmap",
+          "Length": 58091,
+          "Mime": "image/jpeg"
+        }
+      },
+      {
+        "Item": {
+          "DataURI": "android/confidencemap",
+          "Length": 47531,
+          "Mime": "image/jpeg"
+        }
+      }
+    ]
+  },
+  "XMP-Device:Profiles": [
+    {
+      "Profile": {
+        "CameraIndices": [
+          0
+        ],
+        "Type": "DepthPhoto"
+      }
+    }
+  ],
+  "Composite:Aperture": 1.73,
+  "Composite:CircleOfConfusion": 0.0048741711686828,
+  "Composite:DOF": "0.963810891061119 6.21989518431478",
+  "Composite:FOV": 67.3801919655729,
+  "Composite:FocalLength35efl": 27,
+  "Composite:HyperfocalDistance": 2.27510445799754,
+  "Composite:ImageSize": "8 8",
+  "Composite:LightValue": 14.8649348493234,
+  "Composite:Megapixels": 6.4e-05,
+  "Composite:ScaleFactor35efl": 6.16438356164384,
+  "Composite:ShutterSpeed": 0.00017,
+  "Composite:SubSecCreateDate": "2020:02:18 15:30:13.069442-08:00",
+  "Composite:SubSecDateTimeOriginal": "2020:02:18 15:30:13.069442-08:00",
+  "Composite:SubSecModifyDate": "2020:02:18 15:30:13.069442-08:00"
+}

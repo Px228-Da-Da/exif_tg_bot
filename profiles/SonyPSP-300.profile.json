@@ -1,0 +1,23 @@
+{
+  "Make": "Sony Computer Entertainment Inc.",
+  "Model": "PSP-300",
+  "Software": "Camera for PSP(TM) (PlayStation(R)Portable) ver 1.00",
+  "FNumber": 2.8,
+  "MeteringMode": 0,
+  "Flash": 32,
+  "WhiteBalance": 1,
+  "SceneCaptureType": 0,
+  "LightSource": 0,
+  "CustomRendered": 1,
+  "FocalLength": 30.0,
+  "ColorSpace": 1,
+  "XResolution": 72,
+  "YResolution": 72,
+  "ResolutionUnit": "inches",
+  "YCbCrPositioning": 2,
+  "DateTimeOriginal": "2010:02:01 15:40:37",
+  "ISOSpeedRatings": 100,
+  "ExposureBiasValue": 0,
+  "DateTimeDigitized": "2010:02:01 15:40:37",
+  "Orientation": 1
+}

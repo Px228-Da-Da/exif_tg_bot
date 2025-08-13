@@ -1,0 +1,15 @@
+{
+  "SourceFile": "SonyDSLR-A200.jpg",
+  "ExifTool:ExifToolVersion": 13.3,
+  "ExifTool:Warning": "JPEG format error",
+  "System:Directory": "/home/git/Downloads/exif-bot/profiles/Sony",
+  "System:FileAccessDate": "2025:08:12 20:28:18+00:00",
+  "System:FileInodeChangeDate": "2025:08:12 19:32:19+00:00",
+  "System:FileModifyDate": "2009:09:08 18:09:28+00:00",
+  "System:FileName": "SonyDSLR-A200.jpg",
+  "System:FilePermissions": 100700,
+  "System:FileSize": 49838,
+  "File:FileType": "JPEG",
+  "File:FileTypeExtension": "JPG",
+  "File:MIMEType": "image/jpeg"
+}
